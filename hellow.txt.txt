@@ -1,0 +1,7 @@
+ public class hellow
+{
+  public static void main(string[] args)
+  {
+    system.out.println("Hellow World");
+  }
+}

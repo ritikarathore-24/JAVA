@@ -1,0 +1,18 @@
+import java.util.*;
+public class evenodd
+{
+  public static void main(String[] args)
+  {
+    Scanner cs=new Scannner(System.in);
+    System.out.println("Enter the number");
+    int no=sc.nextInt();
+    if(no%2==0)
+    {
+      System.out.println("It is an even number");
+    }
+    else
+    {
+      System.out.println("It is an odd number");
+    }
+   }
+}

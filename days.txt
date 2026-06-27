@@ -1,0 +1,27 @@
+("import java.util.*;
+public class days
+{
+public static void main(String[] args)
+{
+Scanner sc= new Scanner(System.in)
+System.out.print("Press the button");
+int button= sc.nextInt();
+Switch(button)
+{
+case1: System.out.println("MONDAY");
+break;
+case2:System.out.println("TUESDAY");
+case3:System.out.println("WEDNESDAY");
+break;
+case4:System.out.println("THURSDAY");
+break;
+case5:System.out.println("FRIDAY");
+break;
+case6:System.out.println("SATURDAY"):
+break;
+case7:System.out.println("SUNDAY");
+break;
+default:System.out.println("INVALID BUTTON");
+}
+}
+}

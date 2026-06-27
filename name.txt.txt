@@ -1,0 +1,11 @@
+import java.util.*;
+public class name 
+{
+  public static void main(String[] args)
+  {
+    // input
+    scanner sc=new scanner(System.in);
+    string name=sc.next();
+    System.out.print(name);
+   }
+}

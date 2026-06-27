@@ -1,0 +1,10 @@
+public class namedouble
+{
+  public static void main(String[] args)
+  {
+    Scanner sc= new Scanner(Sytem.in);
+    System.out.println("Enter your  first and last name");
+    String name= sc.nextLine();
+    System.out.println(name);
+  }
+}
